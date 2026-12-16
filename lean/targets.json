@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-220258-E97A-SerreUniformityOverTheRationals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1546e08c4420fbdfbd1316f7071a2569bd05335e2ae699f1660ca53021768426",
+      "source": {
+        "revision": "8377f4e42d31779952d88d08eb1c2d6bb0f94b13",
+        "path": "README.md",
+        "sha256": "15708272b098378dc6d24447e4d192aa923f56fb8db77a65243b27a64bf90d73",
+        "authors": [
+          "Jean-Pierre Serre"
+        ],
+        "locator": "Serre, Inventiones Mathematicae 15, Section 4.3, rational-field specialization. Lemos, arXiv:1702.01985v2, Section 1, p. 1, the displayed question beginning “Given a number field”.",
+        "prior_credit": "Serre posed the uniformity question for a fixed number field and proved a bound for each individual non-CM elliptic curve in Théorème 2. Lemos restated the uniform question in his introduction."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a constant $C\\in\\mathbb{N}$ such that for every non-CM elliptic curve $E$ over $\\mathbb{Q}$ and every prime $p>C$, the mod-$p$ Galois representation $\\bar{\\rho}_{E,p}$ is surjective onto $\\operatorname{GL}_2(\\mathbb{F}_p)$? The same constant must work for all such curves.",
+          "title": "Serre’s uniformity question over the rationals",
+          "value": "The proposition asks for one bound on exceptional primes across all non-CM elliptic curves over the rationals. It states surjectivity on the full prime torsion without making a choice of basis."
+        },
+        "zh": {
+          "statement": "是否存在常数 $C\\in\\mathbb{N}$，使得对每条定义在 $\\mathbb{Q}$ 上的非复乘椭圆曲线 $E$ 和每个满足 $p>C$ 的素数 $p$，模 $p$ 伽罗瓦表示 $\\bar{\\rho}_{E,p}$ 都满射到 $\\operatorname{GL}_2(\\mathbb{F}_p)$？同一个常数必须适用于所有这类曲线。",
+          "title": "有理数域上的 Serre 一致性问题",
+          "value": "该命题要求用一个界控制所有非复乘有理椭圆曲线的例外素数，并且无需选取基即可表达对全体素数阶挠点的伽罗瓦满射性。"
+        }
+      }
+    }
+  }
 }
